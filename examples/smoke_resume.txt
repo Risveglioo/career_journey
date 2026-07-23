@@ -1,0 +1,8 @@
+Candidate: Career OS Smoke Test
+
+Experience:
+- Built Python API test automation with pytest and requests.
+- Added CI checks and defect reporting for backend services.
+- Evaluated LLM responses for correctness, safety, and consistency.
+
+Skills: Python, API testing, pytest, Git, CI/CD, LLM evaluation

@@ -1,0 +1,196 @@
+{
+  "questions": [
+    {
+      "skill_id": "测试平台建设",
+      "question": "在设计一个通用的自动化测试平台时，为了支持多种测试类型（UI、API、性能）和灵活扩展，以下哪些架构设计是关键的？",
+      "question_type": "multi_choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "插件化架构，允许动态加载测试执行器"
+        },
+        {
+          "value": "B",
+          "label": "统一的测试用例数据模型，支持不同用例格式"
+        },
+        {
+          "value": "C",
+          "label": "紧耦合的单一技术栈，减少维护成本"
+        },
+        {
+          "value": "D",
+          "label": "分层架构，分离测试调度、执行、报告模块"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "测试平台建设",
+      "question": "你需要为公司搭建一个测试用例管理平台，需求包括用例编写、版本控制、与自动化框架集成。在技术选型时，以下哪种方案最能平衡开发效率和长期维护性？",
+      "question_type": "choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "基于开源项目TestLink进行二次开发"
+        },
+        {
+          "value": "B",
+          "label": "从零开始使用现代Web框架自研"
+        },
+        {
+          "value": "C",
+          "label": "购买商业测试管理工具"
+        },
+        {
+          "value": "D",
+          "label": "使用Excel+SVN进行轻量级管理"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "测试脚本开发",
+      "question": "你在使用Selenium WebDriver编写UI自动化脚本时，经常由于页面加载慢导致元素找不到而失败。以下哪些方法可以有效提高脚本稳定性？",
+      "question_type": "multi_choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "使用显式等待（WebDriverWait）等待特定条件"
+        },
+        {
+          "value": "B",
+          "label": "在所有操作前加固定time.sleep(5)"
+        },
+        {
+          "value": "C",
+          "label": "优化定位策略，使用更稳定的XPath或CSS选择器"
+        },
+        {
+          "value": "D",
+          "label": "实现智能重试机制，在捕获NoSuchElementException后再次尝试"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "测试脚本开发",
+      "question": "在编写API接口测试脚本时，需要处理测试数据之间的依赖关系（如创建资源后获取ID用于后续步骤）。以下哪种做法最佳？",
+      "question_type": "choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "将测试步骤拆分为独立脚本，手动传递参数"
+        },
+        {
+          "value": "B",
+          "label": "使用测试框架的数据驱动功能，从外部文件读取预设ID"
+        },
+        {
+          "value": "C",
+          "label": "在脚本中按顺序编写步骤，使用变量存储并传递动态数据"
+        },
+        {
+          "value": "D",
+          "label": "每个测试用例内部创建所需全部数据，不依赖其他用例"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "自动化测试",
+      "question": "在一个大型项目中推行自动化测试，发现回归测试用例数量庞大，执行时间超过8小时。作为自动化测试负责人，你会优先采取以下哪些措施来优化测试执行效率？",
+      "question_type": "multi_choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "根据业务风险和代码变更影响分析，精简测试用例集"
+        },
+        {
+          "value": "B",
+          "label": "引入并行执行，在多台机器或容器中分布式运行"
+        },
+        {
+          "value": "C",
+          "label": "将所有用例转换为性能测试脚本以减少数量"
+        },
+        {
+          "value": "D",
+          "label": "按功能模块拆分测试套件，并在CI中按需触发"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "自动化测试",
+      "question": "你正在为微服务架构设计自动化测试策略，以下哪种测试类型的覆盖应该放在最高优先级？",
+      "question_type": "choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "端到端（E2E）测试"
+        },
+        {
+          "value": "B",
+          "label": "集成测试"
+        },
+        {
+          "value": "C",
+          "label": "单元测试"
+        },
+        {
+          "value": "D",
+          "label": "契约测试"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "质量效率工具",
+      "question": "为了提升团队的代码质量和开发效率，你计划引入一系列工具。以下哪些工具组合可以有效覆盖静态代码分析、代码覆盖率、和安全检查？",
+      "question_type": "multi_choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "SonarQube"
+        },
+        {
+          "value": "B",
+          "label": "Jenkins"
+        },
+        {
+          "value": "C",
+          "label": "Checkmarx"
+        },
+        {
+          "value": "D",
+          "label": "JaCoCo"
+        }
+      ],
+      "help_text": null
+    },
+    {
+      "skill_id": "质量效率工具",
+      "question": "在CI流水线中集成SonarQube进行代码质量检查，当发现代码不满足质量门禁时，你希望阻止构建继续。以下哪种配置方式最直接？",
+      "question_type": "choice",
+      "options": [
+        {
+          "value": "A",
+          "label": "在Jenkinsfile中使用waitForQualityGate步骤并设置超时"
+        },
+        {
+          "value": "B",
+          "label": "调用SonarQube Web API手动检查状态"
+        },
+        {
+          "value": "C",
+          "label": "依赖SonarQube Scanner的内置参数阻断构建"
+        },
+        {
+          "value": "D",
+          "label": "配置SonarQube的Webhook回调通知Jenkins"
+        }
+      ],
+      "help_text": null
+    }
+  ]
+}

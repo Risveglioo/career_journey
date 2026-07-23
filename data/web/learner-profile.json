@@ -1,0 +1,179 @@
+[
+  {
+    "skill_id": "skill-ai",
+    "current_level": 2,
+    "target_level": 3,
+    "confidence": 0.65,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "project",
+        "title": "experience:none; independence:guided",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-go",
+    "current_level": 2,
+    "target_level": 3,
+    "confidence": 0.65,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "project",
+        "title": "experience:none; independence:guided",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-java",
+    "current_level": 2,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 40.0
+      },
+      {
+        "type": "project",
+        "title": "experience:none; independence:guided",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-python",
+    "current_level": 3,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 70.0
+      },
+      {
+        "type": "project",
+        "title": "experience:project; independence:occasional",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-创新意识",
+    "current_level": 5,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 90.0
+      },
+      {
+        "type": "project",
+        "title": "experience:practice; independence:occasional",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-协同落地能力",
+    "current_level": 5,
+    "target_level": 3,
+    "confidence": 0.8,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 90.0
+      },
+      {
+        "type": "project",
+        "title": "experience:lead; independence:mentor",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-快速学习",
+    "current_level": 3,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 70.0
+      },
+      {
+        "type": "project",
+        "title": "experience:none; independence:independent",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-积极主动",
+    "current_level": 3,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 70.0
+      },
+      {
+        "type": "project",
+        "title": "experience:practice; independence:guided",
+        "uri": null,
+        "score": null
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-自我驱动力",
+    "current_level": 3,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-21",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 70.0
+      },
+      {
+        "type": "project",
+        "title": "experience:project; independence:independent",
+        "uri": null,
+        "score": null
+      }
+    ]
+  }
+]

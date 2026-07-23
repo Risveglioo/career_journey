@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: career-os-bridge
+Version: 0.1.0
+Summary: Lightweight integration layer for the personal AI Career OS.
+Requires-Python: >=3.12
+Requires-Dist: pydantic<3,>=2.10
+Requires-Dist: pypdf<7,>=5
+Requires-Dist: python-docx<2,>=1.1
+Requires-Dist: streamlit<2,>=1.57
+Provides-Extra: dev
+Requires-Dist: coverage<8,>=7; extra == "dev"

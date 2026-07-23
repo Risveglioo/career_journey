@@ -1,0 +1,8 @@
+{
+  "Python": ["python3"],
+  "API Testing": ["接口测试", "api test", "api testing"],
+  "UI Automation": ["UI自动化", "Web自动化", "web ui testing"],
+  "LLM Evaluation": ["大模型评测", "LLM测试", "模型评测"],
+  "CI/CD": ["持续集成", "持续交付"]
+}
+

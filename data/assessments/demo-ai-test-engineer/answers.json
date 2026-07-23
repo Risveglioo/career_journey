@@ -1,0 +1,35 @@
+[
+  {
+    "skill_id": "skill-api-testing",
+    "self_level": 0,
+    "target_level": 3,
+    "quiz_score": 0,
+    "project_title": null,
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-20"
+  },
+  {
+    "skill_id": "skill-llm-evaluation",
+    "self_level": 0,
+    "target_level": 3,
+    "quiz_score": null,
+    "project_title": null,
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-20"
+  },
+  {
+    "skill_id": "skill-python",
+    "self_level": 0,
+    "target_level": 3,
+    "quiz_score": null,
+    "project_title": null,
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-20"
+  }
+]

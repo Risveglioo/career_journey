@@ -1,0 +1,7 @@
+pydantic<3,>=2.10
+pypdf<7,>=5
+python-docx<2,>=1.1
+streamlit<2,>=1.57
+
+[dev]
+coverage<8,>=7

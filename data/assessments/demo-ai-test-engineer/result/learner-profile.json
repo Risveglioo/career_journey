@@ -1,0 +1,33 @@
+[
+  {
+    "skill_id": "skill-api-testing",
+    "current_level": 1,
+    "target_level": 3,
+    "confidence": 0.7,
+    "last_assessed_at": "2026-07-20",
+    "evidence": [
+      {
+        "type": "quiz",
+        "title": "Skill assessment quiz",
+        "uri": null,
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "skill_id": "skill-llm-evaluation",
+    "current_level": 0,
+    "target_level": 3,
+    "confidence": 0.5,
+    "last_assessed_at": "2026-07-20",
+    "evidence": []
+  },
+  {
+    "skill_id": "skill-python",
+    "current_level": 0,
+    "target_level": 3,
+    "confidence": 0.5,
+    "last_assessed_at": "2026-07-20",
+    "evidence": []
+  }
+]

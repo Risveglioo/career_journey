@@ -1,0 +1,12 @@
+[
+  {
+    "skill_id": "skill-python",
+    "self_level": 3,
+    "target_level": 4,
+    "quiz_score": 82,
+    "project_title": "Pytest API automation demo",
+    "project_uri": "Projects/API-Test-Framework.md",
+    "project_independent": true,
+    "assessed_at": "2026-07-19"
+  }
+]

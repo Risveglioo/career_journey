@@ -1,0 +1,6 @@
+{
+  "status": "roadmap_pending_confirmation",
+  "profile_path": "learner-profile.json",
+  "roadmap_path": "pending-roadmap.json",
+  "message": "画像和路线图已生成，请确认后再同步为当前路线。"
+}

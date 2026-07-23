@@ -1,0 +1,4 @@
+We are hiring an AI Test Engineer who can build Python API automation, design
+LLM evaluation datasets, maintain CI pipelines, and test services deployed with
+Docker and Kubernetes. Experience with pytest, performance testing, and clear
+quality reporting is required.

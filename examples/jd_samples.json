@@ -1,0 +1,16 @@
+[
+  {
+    "id": "jd-example-001",
+    "title": "AI测试工程师",
+    "city": "上海",
+    "source": "manual",
+    "collected_at": "2026-07-16",
+    "raw_text": "负责 Python 接口测试与大模型评测。",
+    "skills": [
+      {"name": "Python", "category": "programming", "requirement": "required"},
+      {"name": "接口测试", "category": "testing", "requirement": "required"},
+      {"name": "大模型评测", "category": "ai_testing", "requirement": "required"}
+    ]
+  }
+]
+

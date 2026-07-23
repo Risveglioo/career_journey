@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "8f5b813295bd70ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "61a64bfed769c69f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "673fe5fe142fb37c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "data/assessments/demo-ai-test-engineer/questionnaire.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "questionnaire"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0364622f609d6138",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3aade50453ebf24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e20bdd81e5c29813",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "76a7ee9cfb1c7544",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c1de150e163451c5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "245e6073cba2ed30",
+    "type": "split",
+    "children": [
+      {
+        "id": "525e04f9fa08169e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84ef11af8281e166",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "data/assessments/demo-ai-test-engineer/questionnaire.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for questionnaire"
+            }
+          },
+          {
+            "id": "0db9c084dad30095",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "data/assessments/demo-ai-test-engineer/questionnaire.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from questionnaire"
+            }
+          },
+          {
+            "id": "773e58bc2b1d984d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7593e17aaae78e93",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6b1af433d61a105d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "data/assessments/demo-ai-test-engineer/questionnaire.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of questionnaire"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e20bdd81e5c29813",
+  "lastOpenFiles": [
+    "data/exports/readme-validation/target-skill-map.md",
+    "data/exports/readme-validation/target-skill-map.json",
+    "data/exports/readme-validation",
+    "README.md",
+    "data/exports/smoke/resume-match.json",
+    "data/exports/smoke/repo-analysis.json",
+    "data/exports/smoke",
+    "AI-Career-OS/Integration/CLI-Smoke-Test.md",
+    "examples/obsidian_smoke.md",
+    "examples/smoke_jd.txt",
+    "examples/smoke_resume.txt",
+    "AI-Career-OS/Roadmaps/待确认-个性化路线.md",
+    "scripts/sync_pending_assessment.py",
+    "data/assessments/demo-ai-test-engineer/result/state.json",
+    "data/assessments/demo-ai-test-engineer/result/pending-roadmap.json",
+    "AI-Career-OS/Profile/Assessments/AI-测试工程师-能力问卷.md",
+    "AI-Career-OS/Profile/Learner-Profile.md",
+    "data/assessments/demo-ai-test-engineer/questionnaire.md",
+    "data/exports/demo/current-roadmap.md",
+    "data/exports/demo/target-skill-map.md",
+    "AI-Career-OS/Projects/Repo-Learning-Index.md",
+    "AI-Career-OS/Reviews/Weekly-Review-Index.md",
+    "AI-Career-OS/Roadmaps/Current-Roadmap.md",
+    "AI-Career-OS/Career/Skill-Maps/Target-Skill-Map.md",
+    "AI-Career-OS/Dashboard.md",
+    "AI-Career-OS/Integration/connection-test.md"
+  ]
+}

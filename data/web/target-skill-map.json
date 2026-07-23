@@ -1,0 +1,743 @@
+[
+  {
+    "id": "skill-api-testing",
+    "name": "API Testing",
+    "aliases": [
+      "接口测试",
+      "api test",
+      "api testing"
+    ],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-appium",
+    "name": "Appium",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ci-cd",
+    "name": "CI/CD",
+    "aliases": [
+      "持续集成",
+      "持续交付"
+    ],
+    "category": "DevOps",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-chatgpt",
+    "name": "ChatGPT",
+    "aliases": [],
+    "category": "AI Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-claude-code",
+    "name": "Claude Code",
+    "aliases": [],
+    "category": "AI Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-cursor",
+    "name": "Cursor",
+    "aliases": [],
+    "category": "AI Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-git",
+    "name": "Git",
+    "aliases": [],
+    "category": "Development Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-github-copilot",
+    "name": "GitHub Copilot",
+    "aliases": [],
+    "category": "AI Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-gitlab-ci",
+    "name": "GitLab CI",
+    "aliases": [],
+    "category": "DevOps",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-golang",
+    "name": "Golang",
+    "aliases": [],
+    "category": "Programming Language",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-jmeter",
+    "name": "JMeter",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-junit",
+    "name": "JUnit",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-java",
+    "name": "Java",
+    "aliases": [],
+    "category": "Programming Language",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-jenkins",
+    "name": "Jenkins",
+    "aliases": [],
+    "category": "DevOps",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-linux",
+    "name": "Linux",
+    "aliases": [],
+    "category": "Development Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-postman",
+    "name": "Postman",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-pytest",
+    "name": "Pytest",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-python",
+    "name": "Python",
+    "aliases": [
+      "python3"
+    ],
+    "category": "Programming Language",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-selenium",
+    "name": "Selenium",
+    "aliases": [],
+    "category": "Testing Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ui-automation",
+    "name": "UI Automation",
+    "aliases": [
+      "UI自动化",
+      "Web自动化",
+      "web ui testing"
+    ],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-专项测试",
+    "name": "专项测试",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "name": "使用AI开发自动化脚本",
+    "aliases": [],
+    "category": "Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "name": "使用AI生成测试用例",
+    "aliases": [],
+    "category": "Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "name": "使用AI进行代码理解",
+    "aliases": [],
+    "category": "Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "name": "使用AI进行技术调研",
+    "aliases": [],
+    "category": "Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-ai",
+    "name": "使用AI进行缺陷分析",
+    "aliases": [],
+    "category": "Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-兼容性测试",
+    "name": "兼容性测试",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-前端开发",
+    "name": "前端开发",
+    "aliases": [],
+    "category": "Development",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-功能测试",
+    "name": "功能测试",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-后端开发",
+    "name": "后端开发",
+    "aliases": [],
+    "category": "Development",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-客户端开发",
+    "name": "客户端开发",
+    "aliases": [],
+    "category": "Development",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-开发调试工具",
+    "name": "开发调试工具",
+    "aliases": [],
+    "category": "Development Tool",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-性能测试",
+    "name": "性能测试",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-性能测试实践",
+    "name": "性能测试实践",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-接口自动化",
+    "name": "接口自动化",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-操作系统",
+    "name": "操作系统",
+    "aliases": [],
+    "category": "Technical Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-数据库",
+    "name": "数据库",
+    "aliases": [],
+    "category": "Technical Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-数据结构",
+    "name": "数据结构",
+    "aliases": [],
+    "category": "Technical Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-日志分析",
+    "name": "日志分析",
+    "aliases": [],
+    "category": "Quality Engineering",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-沟通协作能力",
+    "name": "沟通协作能力",
+    "aliases": [],
+    "category": "Soft Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-流水线质量卡点",
+    "name": "流水线质量卡点",
+    "aliases": [],
+    "category": "DevOps",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-测试工具开发",
+    "name": "测试工具开发",
+    "aliases": [],
+    "category": "Development",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-测试方法",
+    "name": "测试方法",
+    "aliases": [],
+    "category": "Testing Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-测试流程",
+    "name": "测试流程",
+    "aliases": [],
+    "category": "Testing Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-测试理论",
+    "name": "测试理论",
+    "aliases": [],
+    "category": "Testing Methodology",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-灰度发布",
+    "name": "灰度发布",
+    "aliases": [],
+    "category": "Quality Engineering",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-监控告警",
+    "name": "监控告警",
+    "aliases": [],
+    "category": "Quality Engineering",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-稳定性测试",
+    "name": "稳定性测试",
+    "aliases": [],
+    "category": "Testing Type",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-线上问题排查",
+    "name": "线上问题排查",
+    "aliases": [],
+    "category": "Quality Engineering",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-编程语言",
+    "name": "编程语言",
+    "aliases": [],
+    "category": "Programming Language",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-自动化测试集成",
+    "name": "自动化测试集成",
+    "aliases": [],
+    "category": "DevOps",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-计算机网络",
+    "name": "计算机网络",
+    "aliases": [],
+    "category": "Technical Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-责任心",
+    "name": "责任心",
+    "aliases": [],
+    "category": "Soft Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-质量度量",
+    "name": "质量度量",
+    "aliases": [],
+    "category": "Quality Engineering",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-质量意识",
+    "name": "质量意识",
+    "aliases": [],
+    "category": "Soft Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  },
+  {
+    "id": "skill-逻辑分析能力",
+    "name": "逻辑分析能力",
+    "aliases": [],
+    "category": "Soft Skill",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-ff8d2ec594"
+    ]
+  }
+]

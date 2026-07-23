@@ -1,0 +1,54 @@
+[
+  {
+    "id": "skill-测试平台建设",
+    "name": "测试平台建设",
+    "aliases": [],
+    "category": "Testing",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-manual.txt-0"
+    ]
+  },
+  {
+    "id": "skill-测试脚本开发",
+    "name": "测试脚本开发",
+    "aliases": [],
+    "category": "Testing",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-manual.txt-0"
+    ]
+  },
+  {
+    "id": "skill-自动化测试",
+    "name": "自动化测试",
+    "aliases": [],
+    "category": "Testing",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-manual.txt-0"
+    ]
+  },
+  {
+    "id": "skill-质量效率工具",
+    "name": "质量效率工具",
+    "aliases": [],
+    "category": "Testing",
+    "target_level": 3,
+    "priority": "high",
+    "job_coverage": 1.0,
+    "prerequisites": [],
+    "evidence_sources": [
+      "web-manual.txt-0"
+    ]
+  }
+]

@@ -1,0 +1,261 @@
+{
+  "version": "assessment-0.1.0",
+  "total_weeks": 8,
+  "stages": [
+    {
+      "id": "stage-1",
+      "title": "Python 程序设计基础",
+      "weeks": [
+        1,
+        2
+      ],
+      "skills": [
+        "skill-python"
+      ],
+      "tasks": [
+        {
+          "id": "task-1.1",
+          "title": "Python 语法与数据结构",
+          "status": "todo",
+          "skills": [
+            "skill-python"
+          ],
+          "estimated_hours": 6.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "实现一个命令行图书管理程序，支持添加、删除、查询图书",
+            "使用列表存储图书，使用字典存储单本图书信息",
+            "程序能处理非法输入并给出提示",
+            "通过 pytest 编写的单元测试（至少 5 个测试用例）"
+          ],
+          "evidence_note": "evidence/phase1/1.1_python_basics.md"
+        },
+        {
+          "id": "task-1.2",
+          "title": "函数与文件操作",
+          "status": "todo",
+          "skills": [
+            "skill-python"
+          ],
+          "estimated_hours": 5.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "将图书数据保存为 JSON 文件，并能正常读取",
+            "封装文件操作为独立模块，函数职责单一",
+            "添加异常处理确保文件损坏时能降级运行",
+            "通过 pytest 测试文件读写模块"
+          ],
+          "evidence_note": "evidence/phase1/1.2_functions_files.md"
+        },
+        {
+          "id": "task-1.3",
+          "title": "面向对象编程与模块化",
+          "status": "todo",
+          "skills": [
+            "skill-python"
+          ],
+          "estimated_hours": 5.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "定义一个 Book 类和 Library 类，封装属性和方法",
+            "Library 类实现图书增删查改，并支持按条件搜索",
+            "代码按模块拆分（models, services, utils）",
+            "通过 pytest 测试所有公开方法"
+          ],
+          "evidence_note": "evidence/phase1/1.3_oop_modules.md"
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "title": "API 开发与测试实战",
+      "weeks": [
+        3,
+        4,
+        5
+      ],
+      "skills": [
+        "skill-python",
+        "skill-api-testing"
+      ],
+      "tasks": [
+        {
+          "id": "task-2.1",
+          "title": "HTTP 协议与 Flask API 搭建",
+          "status": "todo",
+          "skills": [
+            "skill-python",
+            "skill-api-testing"
+          ],
+          "estimated_hours": 6.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "实现 GET/POST/PUT/DELETE 接口操作图书资源",
+            "接口返回正确的状态码和 JSON 格式数据",
+            "使用 Postman 或 curl 进行手动测试并录制结果",
+            "将 API 源码与测试脚本放在同一仓库"
+          ],
+          "evidence_note": "evidence/phase2/2.1_flask_api.md"
+        },
+        {
+          "id": "task-2.2",
+          "title": "requests 库与接口测试用例编写",
+          "status": "todo",
+          "skills": [
+            "skill-api-testing",
+            "skill-python"
+          ],
+          "estimated_hours": 8.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "编写至少 10 个接口测试用例（正常、异常、边界）",
+            "测试用例使用 pytest 组织，并生成测试报告",
+            "使用 fixture 管理测试数据和环境",
+            "所有测试通过，并记录测试执行日志"
+          ],
+          "evidence_note": "evidence/phase2/2.2_requests_testing.md"
+        },
+        {
+          "id": "task-2.3",
+          "title": "API 自动化测试框架设计",
+          "status": "todo",
+          "skills": [
+            "skill-api-testing",
+            "skill-python"
+          ],
+          "estimated_hours": 10.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "实现一个 BaseTest 类，封装通用请求方法和断言",
+            "支持从 YAML/JSON 文件读取测试数据",
+            "添加测试报告插件（如 allure-pytest）",
+            "框架能通过 CI/CD（如 GitHub Actions）自动执行"
+          ],
+          "evidence_note": "evidence/phase2/2.3_automation_framework.md"
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "title": "LLM 大模型评测集成",
+      "weeks": [
+        6,
+        7
+      ],
+      "skills": [
+        "skill-llm-evaluation",
+        "skill-python",
+        "skill-api-testing"
+      ],
+      "tasks": [
+        {
+          "id": "task-3.1",
+          "title": "LLM 基础与 API 调用",
+          "status": "todo",
+          "skills": [
+            "skill-llm-evaluation",
+            "skill-python"
+          ],
+          "estimated_hours": 6.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "成功调用一个 LLM API（如 OpenAI ChatCompletion）",
+            "实现一个简单函数，输入 API 响应和期望结果，让 LLM 判断是否一致",
+            "记录调用耗时、Token 消耗",
+            "使用 pytest 验证 LLM 调用函数的正确性"
+          ],
+          "evidence_note": "evidence/phase3/3.1_llm_basics.md"
+        },
+        {
+          "id": "task-3.2",
+          "title": "构建评测指标与测试用例",
+          "status": "todo",
+          "skills": [
+            "skill-llm-evaluation"
+          ],
+          "estimated_hours": 5.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "定义至少 3 种评测维度（如准确性、完整性、友好性）",
+            "编写 5 个以上 API 测试场景，由 LLM 评分并输出报告",
+            "结果以结构化 JSON 保存，便于分析",
+            "使用 pytest 驱动整个评测流程"
+          ],
+          "evidence_note": "evidence/phase3/3.2_evaluation_metrics.md"
+        },
+        {
+          "id": "task-3.3",
+          "title": "自动化评测流水线",
+          "status": "todo",
+          "skills": [
+            "skill-llm-evaluation",
+            "skill-python",
+            "skill-api-testing"
+          ],
+          "estimated_hours": 5.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "编写 Shell/Python 脚本串联 API 测试和 LLM 评测",
+            "支持命令行参数指定测试范围",
+            "最终生成一份包含 Pass/Fail 和 LLM 评分的综合报告",
+            "流水线能集成到 CI/CD 中"
+          ],
+          "evidence_note": "evidence/phase3/3.3_evaluation_pipeline.md"
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "title": "综合项目交付",
+      "weeks": [
+        8
+      ],
+      "skills": [
+        "skill-python",
+        "skill-api-testing",
+        "skill-llm-evaluation"
+      ],
+      "tasks": [
+        {
+          "id": "task-4.1",
+          "title": "项目集成与展示",
+          "status": "todo",
+          "skills": [
+            "skill-python",
+            "skill-api-testing",
+            "skill-llm-evaluation"
+          ],
+          "estimated_hours": 8.0,
+          "actual_hours": 0.0,
+          "theory": [],
+          "practice_repo": null,
+          "acceptance": [
+            "项目源码结构清晰，包含 README 说明",
+            "一键启动脚本（API 服务+测试+评测）",
+            "运行最终评测流水线并输出综合报告",
+            "准备演示材料（PPT 或视频）展示项目成果"
+          ],
+          "evidence_note": "evidence/phase4/4.1_final_integration.md"
+        }
+      ]
+    }
+  ]
+}

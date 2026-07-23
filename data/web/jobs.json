@@ -1,0 +1,36 @@
+[
+  {
+    "id": "web-manual.txt-0",
+    "title": "目标岗位",
+    "company": null,
+    "city": null,
+    "source": "manual.txt",
+    "source_url": null,
+    "collected_at": "2026-07-23",
+    "experience_years": null,
+    "skills": [
+      {
+        "name": "自动化测试",
+        "category": "Testing",
+        "requirement": "required"
+      },
+      {
+        "name": "测试脚本开发",
+        "category": "Testing",
+        "requirement": "required"
+      },
+      {
+        "name": "测试平台建设",
+        "category": "Testing",
+        "requirement": "required"
+      },
+      {
+        "name": "质量效率工具",
+        "category": "Testing",
+        "requirement": "required"
+      }
+    ],
+    "raw_text": "参与自动化测试工具、测试脚本、测试平台或质量效率工具建设，提升测试效率和交付质量；",
+    "raw_text_hash": "c9c24f4030c7bd45325db0b45b30de096d0542bae545e0bdcb9441a56f9d6aca"
+  }
+]

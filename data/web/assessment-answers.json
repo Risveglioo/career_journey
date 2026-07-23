@@ -1,0 +1,101 @@
+[
+  {
+    "skill_id": "skill-ai",
+    "self_level": 0,
+    "target_level": 3,
+    "quiz_score": null,
+    "project_title": "experience:none; independence:guided",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-go",
+    "self_level": 0,
+    "target_level": 3,
+    "quiz_score": null,
+    "project_title": "experience:none; independence:guided",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-java",
+    "self_level": 1,
+    "target_level": 3,
+    "quiz_score": 40.0,
+    "project_title": "experience:none; independence:guided",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-python",
+    "self_level": 2,
+    "target_level": 3,
+    "quiz_score": 70.0,
+    "project_title": "experience:project; independence:occasional",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-创新意识",
+    "self_level": 3,
+    "target_level": 3,
+    "quiz_score": 90.0,
+    "project_title": "experience:practice; independence:occasional",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-协同落地能力",
+    "self_level": 5,
+    "target_level": 3,
+    "quiz_score": 90.0,
+    "project_title": "experience:lead; independence:mentor",
+    "project_uri": null,
+    "project_independent": true,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-快速学习",
+    "self_level": 2,
+    "target_level": 3,
+    "quiz_score": 70.0,
+    "project_title": "experience:none; independence:independent",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-积极主动",
+    "self_level": 2,
+    "target_level": 3,
+    "quiz_score": 70.0,
+    "project_title": "experience:practice; independence:guided",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  },
+  {
+    "skill_id": "skill-自我驱动力",
+    "self_level": 3,
+    "target_level": 3,
+    "quiz_score": 70.0,
+    "project_title": "experience:project; independence:independent",
+    "project_uri": null,
+    "project_independent": false,
+    "work_case_title": null,
+    "assessed_at": "2026-07-21"
+  }
+]

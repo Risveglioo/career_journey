@@ -1,0 +1,2 @@
+[console_scripts]
+career-os = career_os_bridge.cli:entrypoint
